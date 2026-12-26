@@ -8,6 +8,7 @@
 name: Java CI with Gradle
 
 on:
+workfliw_dispatch:
   push:
     branches: [ "main" ]
   pull_request:
